@@ -1,1 +1,1 @@
-Welcome to the the-web-is-for-everyone-interactive-functionality wiki!
+Code te vinden in: https://github.com/MokhtarAkle/server-side-rendering
