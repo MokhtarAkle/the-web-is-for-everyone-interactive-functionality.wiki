@@ -1,0 +1,1 @@
+Ik heb de server-side rendering repo gebruikt die al online stond op cyclic om slots te besparen, er was dus geen aparte integratie.
